@@ -1,16 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.Insets?>
-<?import javafx.scene.control.Label?>
-<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
 
-<?import javafx.scene.control.Button?>
-<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
-      fx:controller="com.tareas.veterinaria1.HelloController">
-    <padding>
-        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
-    </padding>
+<AnchorPane prefHeight="400" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.tareas.veterinaria1.controlador.MascotaController">
+    <children>
+        <Label fx:id="lblMensaje" layoutX="30.0" layoutY="30.0" text="Ingrese un nuevo Perro" />
+        <TextField fx:id="txtNombre" layoutX="30.0" layoutY="70.0" prefWidth="180.0" promptText="Nombre" />
+        <TextField fx:id="txtEdad" layoutX="30.0" layoutY="120.0" prefWidth="180.0" promptText="Edad" />
+        <TextField fx:id="txtRaza" layoutX="30.0" layoutY="170.0" prefWidth="180.0" promptText="Raza" />
+        <Button fx:id="btnGuardar" layoutX="30.0" layoutY="220.0" onAction="#guardarMascota" text="Guardar" />
 
-    <Label fx:id="welcomeText"/>
-    <Button text="Hello!" onAction="#onHelloButtonClick"/>
-</VBox>
+        <TableView fx:id="tablaPerros" layoutX="240.0" layoutY="30.0" prefHeight="300.0" prefWidth="320.0">
+            <columns>
+                <TableColumn fx:id="colNombre" prefWidth="120.0" text="Nombre" />
+                <TableColumn fx:id="colEdad" prefWidth="60.0" text="Edad" />
+                <TableColumn fx:id="colRaza" prefWidth="140.0" text="Raza" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>
